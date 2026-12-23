@@ -1,1 +1,11 @@
-№,category,item,qty,value,box/№ паллеты
+№,category,item,qty,value,box_or_pallet_no
+1,Living room,2-seat fabric sofa,1,450,PLT-1
+2,Living room,Wooden coffee table,1,80,PLT-1
+3,Kitchen,Dinner plate (porcelain),12,60,Box 1
+4,Kitchen,Drinking glass,10,35,Box 2
+5,Bedroom,Wooden wardrobe 180x60x200 cm,1,350,PLT-2
+6,Bedroom,Bed frame 160x200 cm (disassembled),1,220,PLT-2
+7,Bedroom,Mattress 160x200 cm,1,300,PLT-2
+8,Clothing & textiles,Men's and women's clothing (used),45,0,Boxes 3-8
+9,Books & media,Book - Bulgakov M. - The Master and Margarita - 2015,1,10,Box 9
+10,Electronics (check route rules),TV 43-inch,1,280,PLT-3
